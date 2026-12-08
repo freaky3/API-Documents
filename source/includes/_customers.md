@@ -138,6 +138,7 @@ address || part of address
 email || 
 phone || part of phone number
 mobile || part of mobile number
+taxnr || VAT number
 
 ## Get a Specific Customer
 

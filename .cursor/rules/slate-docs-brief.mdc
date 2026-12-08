@@ -1,0 +1,12 @@
+---
+description: Slate-documentatie blijft kort, in de stijl van de bestaande parameterlijsten
+alwaysApply: true
+---
+
+# Slate-documentatie kort houden
+
+Nieuwe parameters, velden en fouten krijgen één korte zin, in de stijl van de tabel waar ze in staan.
+
+- Geen voorbeelden, geen opsomming van genegeerde tekens, geen uitleg van hoofdletters in een parameterrij.
+- Gedrag dat afwijkt van een gewone exacte match mag in die ene zin, bijvoorbeeld `spaces and punctuation ignored`.
+- Langere uitleg hoort niet in de parameter- of veldtabel.
