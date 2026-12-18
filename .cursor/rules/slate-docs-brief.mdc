@@ -7,6 +7,5 @@ alwaysApply: true
 
 Nieuwe parameters, velden en fouten krijgen één korte zin, in de stijl van de tabel waar ze in staan.
 
-- Geen voorbeelden, geen opsomming van genegeerde tekens, geen uitleg van hoofdletters in een parameterrij.
-- Gedrag dat afwijkt van een gewone exacte match mag in die ene zin, bijvoorbeeld `spaces and punctuation ignored`.
-- Langere uitleg hoort niet in de parameter- of veldtabel.
+- Noem alleen wat de parameter of het veld is, zoals `VAT number` of `part of name`.
+- Geen voorbeelden en geen uitleg over hoe de vergelijking werkt.
