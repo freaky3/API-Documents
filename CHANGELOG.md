@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-27 **update** — `PUT /documents` vermeldt dat lijnen van een afgesloten document niet gewijzigd kunnen worden.
 - 2026-12-08 **new** — `GET /customers` documenteert de queryparameter `taxnr`. Punten, spaties en andere tekens tellen niet mee bij de vergelijking.
 - 2026-11-24 **new** — Producten: `multi` heeft `order_unit`. Hoogstens één multi is de besteleenheid.
 - 2026-11-09 **update** — `/vouchers/` weigert relatie `REG` met `customer_id not allowed`.

@@ -958,7 +958,7 @@ curl "https://api.onlinefact.be/documents/475/" \
 
 This endpoint updates a specific document.
 
-Use the 'lines' array and 'line' value to specify what line of the document to update. If you want to add a line just put 'line:0'.
+Use the 'lines' array and 'line' value to specify what line of the document to update. If you want to add a line just put 'line:0'. Lines of a closed document can't be changed.
 
 ### HTTPS Request
 
