@@ -351,6 +351,8 @@ curl "https://api.onlinefact.be/payments/245/" \
 
 This endpoint deletes the full payment and all linked document/bank links.
 
+A payment on a Z-report cannot be deleted and returns the error `payment is on a Z-report`.
+
 ### HTTPS Request
 
 `DELETE https://api.onlinefact.be/payments/<ID>`
