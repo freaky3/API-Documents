@@ -5542,6 +5542,8 @@ Response returns linked documents in `documents`.
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div>
 <p>This endpoint deletes the full payment and all linked document/bank links.</p>
+
+<p>A payment on a Z-report cannot be deleted and returns the error <code>payment is on a Z-report</code>.</p>
 <h3 id='https-request-4'>HTTPS Request</h3>
 <p><code>DELETE https://api.onlinefact.be/payments/&lt;ID&gt;</code></p>
 <h3 id='url-parameters-2'>URL Parameters</h3>
