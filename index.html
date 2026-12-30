@@ -2066,6 +2066,38 @@ When you create a new API key and secret you have to write down the API secret b
 <td>The ID of the catgory to update</td>
 </tr>
 </tbody></table>
+<h3 id='body-parameters'>Body Parameters</h3>
+<table><thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead><tbody>
+<tr>
+<td>name</td>
+<td>name of the categorie</td>
+</tr>
+<tr>
+<td>parent_id</td>
+<td>id of parent category</td>
+</tr>
+</tbody></table>
+<h3 id='errors'>Errors</h3>
+<table><thead>
+<tr>
+<th>Error</th>
+<th>When</th>
+</tr>
+</thead><tbody>
+<tr>
+<td>parent_id not allowed</td>
+<td>parent is the category itself or one of its subcategories</td>
+</tr>
+<tr>
+<td>category_id not found</td>
+<td>category does not exist</td>
+</tr>
+</tbody></table>
 <h2 id='delete-a-category'>Delete a Category</h2><div class="highlight"><pre class="highlight php tab-php"><code><span class="nv">$ch</span> <span class="o">=</span> <span class="nb">curl_init</span><span class="p">(</span><span class="s2">"https://api.onlinefact.be/categories/8/"</span><span class="p">);</span>
 <span class="nb">curl_setopt</span><span class="p">(</span><span class="nv">$ch</span><span class="p">,</span> <span class="no">CURLOPT_CUSTOMREQUEST</span><span class="p">,</span> <span class="s2">"DELETE"</span><span class="p">);</span>
 <span class="nb">curl_setopt</span><span class="p">(</span><span class="nv">$ch</span><span class="p">,</span> <span class="no">CURLOPT_RETURNTRANSFER</span><span class="p">,</span> <span class="kc">true</span><span class="p">);</span>
@@ -3797,7 +3829,7 @@ Get voucher by barcode: https://api.onlinefact.be/vouchers/?barcode=200000001560
 <tr>
 <td>url_pdf</td>
 <td>string</td>
-<td>URL of PDF document <code>[read-only]</code></td>
+<td>URL of PDF document, valid for 180 days <code>[read-only]</code></td>
 </tr>
 <tr>
 <td>customer</td>
