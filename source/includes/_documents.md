@@ -26,7 +26,7 @@ ogm | integer | unique document number used to do payments `[read-only]`
 user_created_name | string | name of Onlinefact user who created this document `[read-only]`
 user_created_id | integer | ID of Onlinefact user wo created this document `[read-only]`
 datemodified | datetime | timestamp of last modification `[read-only]`
-url_pdf | string | URL of PDF document `[read-only]`
+url_pdf | string | URL of PDF document, valid for 180 days `[read-only]`
 customer | array |
 delivery | array |
 lines | array |

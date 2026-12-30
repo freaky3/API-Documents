@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-30 **update** — `url_pdf` van een document vermeldt dat de link 180 dagen geldig is.
+- 2026-12-30 **update** — `PUT /categories` documenteert `name`, `parent_id` en de fout `parent_id not allowed`.
 - 2026-12-27 **update** — `DELETE /payments` vermeldt dat een betaling op een Z-rapport niet verwijderd kan worden.
 - 2026-12-27 **update** — `PUT /documents` vermeldt dat lijnen van een afgesloten document niet gewijzigd kunnen worden.
 - 2026-12-08 **new** — `GET /customers` documenteert de queryparameter `taxnr`. Punten, spaties en andere tekens tellen niet mee bij de vergelijking.

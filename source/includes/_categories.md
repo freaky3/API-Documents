@@ -243,6 +243,20 @@ Parameter | Description
 --------- | -----------
 ID | The ID of the catgory to update
 
+### Body Parameters
+
+Parameter | Description
+--------- | -----------
+name | name of the categorie
+parent_id | id of parent category
+
+### Errors
+
+Error | When
+--------- | -----------
+parent_id not allowed | parent is the category itself or one of its subcategories
+category_id not found | category does not exist
+
 
 ## Delete a Category
 
